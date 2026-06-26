@@ -1,0 +1,2 @@
+# Buxoro-Akademiyasi
+Buxoro Akademiyasi
